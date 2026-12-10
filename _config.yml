@@ -1,0 +1,6 @@
+# written by scripts/sync-release-repo.sh in the source repo: edit it there, not here
+title: ZbotGo
+description: Record in full quality and live-stream at the same time, with an XbotGo Chameleon
+theme: jekyll-theme-primer
+kramdown:
+  parse_block_html: true
