@@ -11,7 +11,9 @@ accounts and no ads, and it never sells or shares your data.
 
 ## What stays on your phone
 
-- **Recordings** are saved to your phone (`Movies/ZbotGo`). ZbotGo never uploads them anywhere.
+- **Recordings** are saved to your phone (`Movies/ZbotGo`), and their trimmed copies to
+  `Movies/ZbotGo/Trimmed`. ZbotGo uploads one only when you tap Upload, and only to your YouTube
+  channel (see below).
 - **Settings**: the camera and remote you added, stream and recording quality, the sport, and a stream
   server and key if you entered one.
 - **Your YouTube sign-in**, if you use it (see below).
@@ -28,7 +30,8 @@ delete them.
 | Camera and microphone | To record the game and live-stream it. |
 | Bluetooth | To connect to the XbotGo camera and remote. |
 | Location | Android requires it for finding Bluetooth devices: the XbotGo remote advertises as a "beacon", which Android shows only to apps with location access. ZbotGo never reads or stores your location. |
-| Internet | To live-stream, sign in to YouTube, test your upload speed, check for updates and send crash reports. |
+| Internet | To live-stream, sign in to YouTube, upload a game you choose to YouTube, test your upload speed, check for updates and send crash reports. |
+| Notifications and running in the background | To keep a game's export or upload going with the screen off, and show its progress. |
 
 ## Live streaming
 
@@ -47,7 +50,8 @@ it. Cloudflare sees your IP address, as any website does; its
 
 ## YouTube
 
-ZbotGo uses **YouTube API Services** to go live on your channel without you copying a stream key. By
+ZbotGo uses **YouTube API Services** to go live on your channel without you copying a stream key, and
+to upload a recorded game when you ask it to. By
 using this feature you agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms), and
 Google's use of your data is covered by the [Google Privacy Policy](https://policies.google.com/privacy).
 
@@ -57,7 +61,9 @@ Google's use of your data is covered by the [Google Privacy Policy](https://poli
 - reads your **channel's name**, to show which channel you're signed in to;
 - creates one reusable **live stream** called "ZbotGo" on your channel, and reads its stream address;
 - **creates, starts and ends live broadcasts** with the title, description and privacy (public,
-  unlisted or private) you enter when you go live.
+  unlisted or private) you enter when you go live;
+- **uploads a video** of a game you recorded, only when you tap Upload, with the title, description
+  and privacy you enter, and reads back its id and privacy to link to it.
 
 ZbotGo doesn't read your videos, comments, subscriptions, watch history, email address or any other
 account data.

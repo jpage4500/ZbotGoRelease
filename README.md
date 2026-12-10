@@ -43,8 +43,9 @@ connection, and a full-quality recording that never depends on it.
 
 ## Features
 
-- **Recording**: 1080p (or 4K) at a high bitrate, saved to the phone (`Movies/ZbotGo`) and ready to
-  upload after the game
+- **Recording**: 1080p (or 4K) at a high bitrate, saved to the phone (`Movies/ZbotGo`). A long game
+  is saved in parts (a new file every 10 minutes, and at each pause), so a crash or a dead battery
+  loses only the last few minutes. The parts show as one game
 - **Live stream**: 360p, 540p or 720p to YouTube Live, or to any RTMP server. Sign in to YouTube once;
   each GO LIVE then asks only for a title
 - **Keeps streaming on bad connections**: the stream's bitrate drops when the connection struggles and
@@ -53,6 +54,16 @@ connection, and a full-quality recording that never depends on it.
   tracking
 - **Steering**: the on-screen arrows or the XbotGo remote move the camera when it loses the play.
   Tracking comes back 2 seconds after you let go
+- **Recorded games**: every game you've filmed, under Today, Yesterday and each month, with when it
+  started, how long it is and its size. Play, share or delete one, or several at once
+- **Merge**: stopped and started again by mistake? Select the pieces and Merge: they become one game,
+  in the order they were recorded
+- **Trim**: cut out the warm-up, halftime and what comes after. Move to where the game starts and tap
+  Split, then Cut the part you don't want; do the same at halftime and the end. Export then saves a
+  trimmed copy in full quality, in a minute or two, as nothing is re-encoded
+- **Upload to YouTube**: send the trimmed copy (or the whole game) to your channel in full quality,
+  with a title, description and who can watch. It carries on with the screen off, and picks up where
+  it left off after a dropped connection or a restart
 - **Free, no ads, no account**
 
 ---
@@ -85,9 +96,53 @@ Not available yet.
 
 ---
 
+## FAQ
+
+**Why does the screen go dark when I lock it?**
+Locking the screen while filming (top left) also turns it down to its dimmest, which saves battery
+and keeps the phone cooler over a long game. Recording, the live stream and the remote all carry on.
+Tap **Locked · tap to unlock** and the brightness comes back.
+
+**What if my upload isn't fast enough for the stream size I picked?**
+GO LIVE tests your upload first (about 8 seconds; tap **Skip** if you're in a hurry) and picks the
+sharpest size the connection can carry, up to the size in the Live stream settings. You can still pick
+another before going live. Once live, the stream lowers its bitrate when the connection struggles and
+raises it again when it recovers. The size stays the same, so on a weak connection a smaller size
+looks sharper than a larger one starved of bitrate.
+
+**Why is my game saved as several files?**
+So that a crash, a dead battery or the phone shutting down only loses the part being written: a video
+file can't be played until it's finished. ZbotGo starts a new file every 10 minutes and whenever you
+pause. Recorded games shows them as one game, and Export joins them into one video. Change how often
+(or turn it off) in **Settings ▸ Advanced ▸ Save in parts**.
+
+**Why do my trim cuts start a second or two early?**
+Export copies the video without re-encoding it, which keeps it in full quality and makes it fast, but
+it can only start a kept part on a "keyframe". ZbotGo records one every 2 seconds, so each kept part
+starts up to 2 seconds before your split.
+
+**YouTube made my upload private. Why?**
+YouTube keeps videos uploaded by an app private until Google has reviewed that app. Until ZbotGo has
+been, change the video to unlisted or public in YouTube Studio once it's uploaded. Live streams aren't
+affected.
+
+**How big is the upload?**
+About 5.5 GB for an hour of 1080p at Standard quality, and about 18 GB for 4K. Upload on Wi-Fi if you
+can: ZbotGo warns you when you're not on it.
+
+**What happens if the phone gets too hot?**
+The phone's temperature shows next to its battery. ZbotGo warns you as it warms up. If it gets hot
+while streaming, the live stream drops to half its bitrate. If it stays hot for 3 minutes, or gets
+close to the point where the phone would shut the camera off, the live stream stops so the recording
+keeps going. A YouTube broadcast stays open: tap GO LIVE once the phone cools down to carry on at the
+same link. Shade the phone, and take it out of a thick case or off the charger if you can.
+
+---
+
 ## Privacy
 
-Recordings stay on your phone, and the live stream goes only where you send it. ZbotGo has no
+Recordings stay on your phone unless you upload one to YouTube, and the live stream goes only where you
+send it. ZbotGo has no
 accounts and no ads. See the [privacy policy](PRIVACY.md) for what the YouTube sign-in can access and
 the little the app sends back.
 
@@ -107,8 +162,8 @@ maintaining it is critical for making it last.
 
 ## Support
 
-Found a bug or want something added? Send feedback from the app (**Settings ▸ About ▸ Support /
-Feedback**) or [open an issue](https://github.com/jpage4500/ZbotGoRelease/issues).
+Found a bug or want something added? Send feedback from the app (**Settings ▸ App ▸ Send feedback**)
+or [open an issue](https://github.com/jpage4500/ZbotGoRelease/issues).
 
 I try to be very responsive to support or bug requests. If it's something that's feasible and makes
 sense to add, I'll do it.
