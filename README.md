@@ -7,8 +7,67 @@
 **Record in full quality and live-stream at the same time, with an XbotGo Chameleon**
 
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#install-android)
+[![Coming soon: iOS, Mac, Windows, Linux](https://img.shields.io/badge/Coming_soon-iOS_%C2%B7_Mac_%C2%B7_Windows_%C2%B7_Linux-555555?style=for-the-badge)](#install-other)
 
 <img src="resources/screenshots/camera-live.jpg" width="840" alt="Recording a basketball game and streaming it live to YouTube">
+
+</div>
+
+---
+
+## What is it?
+
+ZbotGo is an app for **filming youth sports with an XbotGo Chameleon camera**. It records the game in
+full quality on your phone and live-streams it to YouTube at the same time, so family who can't make
+it can watch live and you still have a sharp copy to upload after the game.
+
+## Why I wrote this?
+
+I film my kid's basketball games with an XbotGo Chameleon, and one thing kept bugging me: the XbotGo
+app streams at the same resolution it records, and gym Wi-Fi or cell data can't keep up with 1080p/4k. 
+So, I have to choose between streaming low quality video or saving high quality but not live-stream. 
+
+## Why you might like it
+
+ZbotGo saves the full-quality recording and can also live-stream at a lower quality which adapts to your data connection
+
+---
+
+## Features
+
+- **Recording**: 1080p (or 4K) at a high bitrate, saved to the phone (`Movies/ZbotGo`). A long game
+  is saved in parts (a new file every 10 minutes, and at each pause), so a crash or a dead battery
+  loses only the last few minutes. The parts show as one game
+- **Live stream**: 360p, 540p or 720p to YouTube Live, or to any RTMP server. Sign in to YouTube once;
+  each GO LIVE then asks only for a title
+- **Keeps streaming on bad connections**: the stream's bitrate drops when the connection struggles and
+  recovers when it improves. It reconnects on its own after a dropout and never touches the recording
+- **XbotGo camera**: connects to the Chameleon over Bluetooth, picks the sport and turns on its own AI
+  tracking
+- **Steering**: the on-screen arrows or the XbotGo remote move the camera when it loses the play.
+  Tracking comes back 2 seconds after you let go
+- **Full XbotGo remote support**: the arrows steer, the record button starts and pauses (hold it to
+  stop), the dot marks a highlight, and a double-press of power turns the camera back to the middle
+- **Highlights**: every highlight you marked shows on the game. Make them into one video or a clip of
+  each, then play or share them
+- **Recorded games**: every game you've filmed, under Today, Yesterday and each month, with when it
+  started, how long it is and its size. Play, share or delete one, or several at once
+- **Merge**: stopped and started again by mistake? Select the pieces and Merge: they become one game,
+  in the order they were recorded
+- **Trim**: cut out the warm-up, halftime and what comes after. Set a Mark where the game starts and
+  one where it ends, then Exclude the sections before and after; do the same at halftime. Export then
+  saves a trimmed copy in full quality, in a minute or two, as nothing is re-encoded
+- **Upload to YouTube**: send the trimmed copy (or the whole game) to your channel in full quality,
+  with a title, description and who can watch. It carries on with the screen off, and picks up where
+  it left off after a dropped connection or a restart
+- **No XbotGo watermark**, and no XbotGo product ads or notifications
+- **Free, no ads, no account**
+
+---
+
+## Screenshots
+
+<div align="center">
 
 <table>
   <tr>
@@ -27,47 +86,6 @@
 
 ---
 
-## What is it?
-
-ZbotGo is an app for **filming youth sports with an XbotGo Chameleon camera**. It records the game in
-full quality on your phone and live-streams it to YouTube at the same time, so family who can't make
-it can watch live and you still have a sharp copy to upload after the game.
-
-## Why you might like it
-
-Gym Wi-Fi and cell data are rarely good enough for a 1080p live stream, and the XbotGo app streams at
-the same resolution it records. ZbotGo splits the two: a small live stream that keeps up with a weak
-connection, and a full-quality recording that never depends on it.
-
----
-
-## Features
-
-- **Recording**: 1080p (or 4K) at a high bitrate, saved to the phone (`Movies/ZbotGo`). A long game
-  is saved in parts (a new file every 10 minutes, and at each pause), so a crash or a dead battery
-  loses only the last few minutes. The parts show as one game
-- **Live stream**: 360p, 540p or 720p to YouTube Live, or to any RTMP server. Sign in to YouTube once;
-  each GO LIVE then asks only for a title
-- **Keeps streaming on bad connections**: the stream's bitrate drops when the connection struggles and
-  recovers when it improves. It reconnects on its own after a dropout and never touches the recording
-- **XbotGo camera**: connects to the Chameleon over Bluetooth, picks the sport and turns on its own AI
-  tracking
-- **Steering**: the on-screen arrows or the XbotGo remote move the camera when it loses the play.
-  Tracking comes back 2 seconds after you let go
-- **Recorded games**: every game you've filmed, under Today, Yesterday and each month, with when it
-  started, how long it is and its size. Play, share or delete one, or several at once
-- **Merge**: stopped and started again by mistake? Select the pieces and Merge: they become one game,
-  in the order they were recorded
-- **Trim**: cut out the warm-up, halftime and what comes after. Move to where the game starts and tap
-  Split, then Cut the part you don't want; do the same at halftime and the end. Export then saves a
-  trimmed copy in full quality, in a minute or two, as nothing is re-encoded
-- **Upload to YouTube**: send the trimmed copy (or the whole game) to your channel in full quality,
-  with a title, description and who can watch. It carries on with the screen off, and picks up where
-  it left off after a dropped connection or a restart
-- **Free, no ads, no account**
-
----
-
 <a id="install-section"></a>
 
 ## Install
@@ -81,9 +99,12 @@ new version.
 - Download [**ZbotGo.apk**](https://github.com/jpage4500/ZbotGoRelease/releases/download/android/ZbotGo.apk)
   on the phone and open it. Android asks once to allow installs from your browser
 
-<h3>iPhone / iPad</h3>
+<a name="install-other"></a>
+<h3>iPhone / iPad, Mac, Windows and Linux</h3>
 
-Not available yet.
+Not available yet, but they can be added if there's demand. A desktop version is easy; an iPhone
+version mostly takes patience getting it through the App Store. If you'd use one,
+[say so](https://github.com/jpage4500/ZbotGoRelease/issues).
 
 ## Setup
 
@@ -159,7 +180,6 @@ unmanageable. I will NEVER release any AI SLOP. Software can work differently fo
 maintaining it is critical for making it last.
 
 ---
-
 ## Support
 
 Found a bug or want something added? Send feedback from the app (**Settings ▸ App ▸ Send feedback**)
