@@ -28,7 +28,7 @@ delete them.
 | Camera and microphone | To record the game and live-stream it. |
 | Bluetooth | To connect to the XbotGo camera and remote. |
 | Location | Android requires it for finding Bluetooth devices: the XbotGo remote advertises as a "beacon", which Android shows only to apps with location access. ZbotGo never reads or stores your location. |
-| Internet | To live-stream, sign in to YouTube, check for updates and send crash reports. |
+| Internet | To live-stream, sign in to YouTube, test your upload speed, check for updates and send crash reports. |
 
 ## Live streaming
 
@@ -39,6 +39,11 @@ When you tap GO LIVE, the video goes straight from your phone to the destination
   applies to the stream.
 
 ZbotGo doesn't send the stream anywhere else and doesn't store it.
+
+**Speed test.** Settings → Live stream → Test uploads random data (nothing from your phone) to
+Cloudflare's public speed test server, speed.cloudflare.com, for about 8 seconds, only when you tap
+it. Cloudflare sees your IP address, as any website does; its
+[privacy policy](https://www.cloudflare.com/privacypolicy/) applies.
 
 ## YouTube
 

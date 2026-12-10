@@ -8,6 +8,21 @@
 
 [![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#install-android)
 
+<img src="resources/screenshots/camera-live.jpg" width="840" alt="Recording a basketball game and streaming it live to YouTube">
+
+<table>
+  <tr>
+    <td colspan="2" align="center"><img src="resources/screenshots/camera-paused.jpg" width="400" alt="Recording paused"><br><sub>Pause and resume</sub></td>
+    <td colspan="2" align="center"><img src="resources/screenshots/camera-locked.jpg" width="400" alt="Screen locked while filming"><br><sub>Lock the screen; the remote still works</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="resources/screenshots/home.png" width="190" alt="Home screen"><br><sub>Home</sub></td>
+    <td align="center"><img src="resources/screenshots/live-stream.png" width="190" alt="Live stream settings"><br><sub>Live stream</sub></td>
+    <td align="center"><img src="resources/screenshots/sport.png" width="190" alt="Sport settings"><br><sub>Sport</sub></td>
+    <td align="center"><img src="resources/screenshots/recording.png" width="190" alt="Recording settings"><br><sub>Recording</sub></td>
+  </tr>
+</table>
+
 </div>
 
 ---
