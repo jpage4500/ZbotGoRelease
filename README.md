@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="icon.png" width="128" alt="ZbotGo icon">
+<img src="icon.png" width="128" alt="BleacherCam icon">
 
-# ZbotGo
+# BleacherCam
 
 **Record in full quality and live-stream at the same time, with an XbotGo Chameleon**
 
@@ -15,9 +15,9 @@
 
 ---
 
-## What is it?
+## What is it?  
 
-ZbotGo is an app for **filming youth sports with an XbotGo Chameleon camera**. It records the game in
+BleacherCam is an app for **filming youth sports with an XbotGo Chameleon camera**. It records the game in
 full quality on your phone and live-streams it to YouTube at the same time, so family who can't make
 it can watch live and you still have a sharp copy to upload after the game.
 
@@ -29,13 +29,13 @@ So, I have to choose between streaming low quality video or saving high quality 
 
 ## Why you might like it
 
-ZbotGo saves the full-quality recording and can also live-stream at a lower quality which adapts to your data connection
+BleacherCam saves the full-quality recording and can also live-stream at a lower quality which adapts to your data connection
 
 ---
 
 ## Features
 
-- **Recording**: 1080p (or 4K) at a high bitrate, saved to the phone (`Movies/ZbotGo`). A long game
+- **Recording**: 1080p (or 4K) at a high bitrate, saved to the phone (`Movies/BleacherCam`). A long game
   is saved in parts (a new file every 10 minutes, and at each pause), so a crash or a dead battery
   loses only the last few minutes. The parts show as one game
 - **Live stream**: 360p, 540p or 720p to YouTube Live, or to any RTMP server. Sign in to YouTube once;
@@ -57,9 +57,8 @@ ZbotGo saves the full-quality recording and can also live-stream at a lower qual
 - **Trim**: cut out the warm-up, halftime and what comes after. Set a Mark where the game starts and
   one where it ends, then Exclude the sections before and after; do the same at halftime. Export then
   saves a trimmed copy in full quality, in a minute or two, as nothing is re-encoded
-- **Upload to YouTube**: send the trimmed copy (or the whole game) to your channel in full quality,
-  with a title, description and who can watch. It carries on with the screen off, and picks up where
-  it left off after a dropped connection or a restart
+- **Upload to YouTube**: send the trimmed copy (or the whole game) to the YouTube app in full quality.
+  The description and the highlights as chapters are copied, ready to paste
 - **No XbotGo watermark**, and no XbotGo product ads or notifications
 - **Free, no ads, no account**
 
@@ -90,13 +89,13 @@ ZbotGo saves the full-quality recording and can also live-stream at a lower qual
 
 ## Install
 
-ZbotGo is **free** on GitHub. It checks for updates itself: you'll be told in the app when there's a
+BleacherCam is **free** on GitHub. It checks for updates itself: you'll be told in the app when there's a
 new version.
 
 <a name="install-android"></a>
 <h3>Android phone / tablet</h3>
 
-- Download [**ZbotGo.apk**](https://github.com/jpage4500/ZbotGoRelease/releases/download/android/ZbotGo.apk)
+- Download [**BleacherCam.apk**](https://github.com/jpage4500/ZbotGoRelease/releases/download/android/BleacherCam.apk)
   on the phone and open it. Android asks once to allow installs from your browser
 
 <a name="install-other"></a>
@@ -109,8 +108,8 @@ version mostly takes patience getting it through the App Store. If you'd use one
 ## Setup
 
 1. Close the XbotGo app (force-stop it). The camera accepts only one connection at a time
-2. Turn on the camera and, optionally, the remote, and add them on ZbotGo's home screen. After that
-   ZbotGo connects to them on its own
+2. Turn on the camera and, optionally, the remote, and add them on BleacherCam's home screen. After that
+   BleacherCam connects to them on its own
 3. In **Settings**, sign in to YouTube once. Or pick **Custom server** and paste an RTMP server and
    stream key (Facebook, another service, or YouTube Studio ▸ Go live ▸ Stream). Then pick the
    stream quality, the recording quality and the sport
@@ -133,26 +132,21 @@ looks sharper than a larger one starved of bitrate.
 
 **Why is my game saved as several files?**
 So that a crash, a dead battery or the phone shutting down only loses the part being written: a video
-file can't be played until it's finished. ZbotGo starts a new file every 10 minutes and whenever you
+file can't be played until it's finished. BleacherCam starts a new file every 10 minutes and whenever you
 pause. Recorded games shows them as one game, and Export joins them into one video. Change how often
 (or turn it off) in **Settings ▸ Advanced ▸ Save in parts**.
 
 **Why do my trim cuts start a second or two early?**
 Export copies the video without re-encoding it, which keeps it in full quality and makes it fast, but
-it can only start a kept part on a "keyframe". ZbotGo records one every 2 seconds, so each kept part
+it can only start a kept part on a "keyframe". BleacherCam records one every 2 seconds, so each kept part
 starts up to 2 seconds before your split.
-
-**YouTube made my upload private. Why?**
-YouTube keeps videos uploaded by an app private until Google has reviewed that app. Until ZbotGo has
-been, change the video to unlisted or public in YouTube Studio once it's uploaded. Live streams aren't
-affected.
 
 **How big is the upload?**
 About 5.5 GB for an hour of 1080p at Standard quality, and about 18 GB for 4K. Upload on Wi-Fi if you
-can: ZbotGo warns you when you're not on it.
+can: BleacherCam warns you when you're not on it.
 
 **What happens if the phone gets too hot?**
-The phone's temperature shows next to its battery. ZbotGo warns you as it warms up. If it gets hot
+The phone's temperature shows next to its battery. BleacherCam warns you as it warms up. If it gets hot
 while streaming, the live stream drops to half its bitrate. If it stays hot for 3 minutes, or gets
 close to the point where the phone would shut the camera off, the live stream stops so the recording
 keeps going. A YouTube broadcast stays open: tap GO LIVE once the phone cools down to carry on at the
@@ -163,7 +157,7 @@ same link. Shade the phone, and take it out of a thick case or off the charger i
 ## Privacy
 
 Recordings stay on your phone unless you upload one to YouTube, and the live stream goes only where you
-send it. ZbotGo has no
+send it. BleacherCam has no
 accounts and no ads. See the [privacy policy](PRIVACY.md) for what the YouTube sign-in can access and
 the little the app sends back.
 
