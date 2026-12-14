@@ -1,10 +1,11 @@
 # BleacherCam Privacy Policy
 
-_Last updated: December 11, 2026_
+_Last updated: December 13, 2026_
 
 BleacherCam is an app for filming youth sports with an XbotGo Chameleon camera. It records the game on your
 phone and can live-stream it to YouTube or another streaming server. This page explains what the app
-accesses, where that data goes, and how to remove it.
+accesses, where that data goes, and how to remove it. It covers the Android app and the iPhone and iPad app;
+"your phone" means whichever device you use.
 
 In short: your videos stay on your phone or go to the streaming service you pick. BleacherCam has no
 accounts and no ads, and it never sells or shares your data.
@@ -13,7 +14,8 @@ accounts and no ads, and it never sells or shares your data.
 
 - **Recordings** are saved to your phone (`Movies/BleacherCam`), and their trimmed copies to
   `Movies/BleacherCam/Trimmed`. Games recorded when the app was called ZbotGo stay in
-  `Movies/ZbotGo`. A recording leaves your phone only when you share it or upload it to YouTube
+  `Movies/ZbotGo`. On an iPhone or iPad they're in the app's own folder, which the Files app shows as
+  BleacherCam; they aren't included in iCloud backups. A recording leaves your phone only when you share it or upload it to YouTube
   (see below).
 - **Settings**: the camera and remote you added, stream and recording quality, the sport, and a stream
   server and key if you entered one.
@@ -21,8 +23,9 @@ accounts and no ads, and it never sells or shares your data.
 - **A log file** of what the app did, used to fix problems. It contains no video, no stream key and no
   sign-in token.
 
-Uninstalling BleacherCam deletes all of this except your recordings, which stay in `Movies` until you
-delete them.
+On Android, uninstalling BleacherCam deletes all of this except your recordings, which stay in `Movies`
+until you delete them. On an iPhone or iPad, deleting the app deletes the recordings too: save the ones you
+want to Photos first.
 
 ## Permissions
 
@@ -30,9 +33,10 @@ delete them.
 |---|---|
 | Camera and microphone | To record the game and live-stream it. |
 | Bluetooth | To connect to the XbotGo camera and remote. |
-| Location | Android requires it for finding Bluetooth devices: the XbotGo remote advertises as a "beacon", which Android shows only to apps with location access. BleacherCam never reads or stores your location. |
+| Location (Android only) | Android requires it for finding Bluetooth devices: the XbotGo remote advertises as a "beacon", which Android shows only to apps with location access. BleacherCam never reads or stores your location. The iPhone and iPad app doesn't ask for it. |
 | Internet | To live-stream, sign in to YouTube, test your upload speed, check for updates and send crash reports. |
-| Notifications and running in the background | To keep a game's export going with the screen off, and show its progress. |
+| Photos (iPhone and iPad only) | To add a video to your photos when you choose Save Video. BleacherCam can't see the photos and videos you already have. |
+| Notifications and running in the background (Android only) | To keep a game's export going with the screen off, and show its progress. |
 
 ## Live streaming
 
@@ -72,7 +76,8 @@ Google's use of your data is covered by the [Google Privacy Policy](https://poli
 
 **Uploading a game.** Upload normally opens the YouTube app and hands it the video you picked. The YouTube
 app does the upload, with the account you use there, and BleacherCam copies the description to your
-clipboard for you to paste.
+clipboard for you to paste. On an iPhone or iPad, Upload opens the share sheet instead, and the video goes to
+the app you pick there.
 
 BleacherCam doesn't read your videos, comments, subscriptions, watch history, email address or any other
 account data.
@@ -104,7 +109,7 @@ YouTube Studio.
 
 BleacherCam sends a small amount of data to a server the developer runs, to count usage and fix bugs:
 
-- **Usage counts.** When the app starts and stops, it sends a record with:
+- **Usage counts.** The iPhone and iPad app doesn't send these. On Android, when the app starts and stops, it may send a record with:
   - a random install ID (not tied to you or your accounts)
   - the app version
   - the OS and its version, the device model and the CPU type
@@ -124,8 +129,8 @@ used for advertising.
 
 ## Update checks
 
-If you installed BleacherCam from Google Play, Play keeps it up to date and the app doesn't check for
-updates itself. If you installed it from GitHub, the app asks GitHub about once a day whether a newer
+If you installed BleacherCam from the App Store or Google Play, the store keeps it up to date and the app
+doesn't check for updates itself. If you installed it from GitHub, the app asks GitHub about once a day whether a newer
 version has been released. GitHub sees the request
 the same way it sees any visit to a web page; BleacherCam sends nothing else with it.
 

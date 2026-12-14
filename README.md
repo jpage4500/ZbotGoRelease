@@ -6,7 +6,7 @@
 
 **Record in full quality and live-stream at the same time, with an XbotGo Chameleon**
 
-[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#install-android)
+[![Get it on Google Play](https://img.shields.io/badge/Get_it_on-Google_Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpage4500.zbotgo)
 [![Coming soon: iOS, Mac, Windows, Linux](https://img.shields.io/badge/Coming_soon-iOS_%C2%B7_Mac_%C2%B7_Windows_%C2%B7_Linux-555555?style=for-the-badge)](#install-other)
 
 <img src="resources/screenshots/camera-live.jpg" width="840" alt="Recording a basketball game and streaming it live to YouTube">
@@ -89,21 +89,27 @@ BleacherCam saves the full-quality recording and can also live-stream at a lower
 
 ## Install
 
-BleacherCam is **free** on GitHub. It checks for updates itself: you'll be told in the app when there's a
-new version.
+BleacherCam is **free**, on Google Play or as a download from GitHub.
 
 <a name="install-android"></a>
 <h3>Android phone / tablet</h3>
 
-- Download [**BleacherCam.apk**](https://github.com/jpage4500/ZbotGoRelease/releases/download/android/BleacherCam.apk)
-  on the phone and open it. Android asks once to allow installs from your browser
+- **Google Play** (recommended): [**get BleacherCam on Google Play**](https://play.google.com/store/apps/details?id=com.jpage4500.zbotgo),
+  which also keeps it up to date
+- **Without Google Play**: download [**BleacherCam.apk**](https://github.com/jpage4500/ZbotGoRelease/releases/download/android/BleacherCam.apk)
+  on the phone and open it. Android asks once to allow installs from your browser. This one checks for
+  updates itself and tells you when there's a new version
+
+Pick one: they install as two separate apps. If you switch, your settings don't carry over and the new app
+lists only the games it records itself. The videos you already have stay on the phone, in `Movies/BleacherCam`.
 
 <a name="install-other"></a>
 <h3>iPhone / iPad, Mac, Windows and Linux</h3>
 
-Not available yet, but they can be added if there's demand. A desktop version is easy; an iPhone
-version mostly takes patience getting it through the App Store. If you'd use one,
-[say so](https://github.com/jpage4500/ZbotGoRelease/issues).
+The **iPhone and iPad** version is coming soon to the App Store.
+
+A Mac, Windows or Linux version isn't available yet, but it can be added if there's demand. If you'd use
+one, [say so](https://github.com/jpage4500/ZbotGoRelease/issues).
 
 ## Setup
 
