@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- where the second phone's QR code leads when BleacherCam isn't installed, or the phone opened a browser anyway
+     (docs/Second Phone.md, "The QR link"). copied to the public site by scripts/sync-release-repo.sh: edit it here.
+     the code's key is after the #, which a browser doesn't send: keep it so, and load nothing from other sites -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Connect to BleacherCam</title>
+<link rel="icon" href="/icon.png">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0b0c0e; color: #f4f5f7; font: 17px/1.5 system-ui, -apple-system, sans-serif; }
+  main { max-width: 440px; margin: 0 auto; padding: 40px 20px; }
+  img { width: 72px; height: 72px; border-radius: 18px; display: block; }
+  h1 { font-size: 27px; line-height: 1.2; margin: 20px 0 8px; text-wrap: balance; overflow-wrap: anywhere; }
+  h2 { font-size: 18px; margin: 0 0 4px; }
+  p { margin: 0 0 12px; color: #a9adb6; }
+  .button { display: block; text-align: center; padding: 15px 18px; border-radius: 16px; font-weight: 700; text-decoration: none; margin-top: 12px; }
+  .main { background: #c8f25a; color: #0b0c0e; font-size: 19px; margin: 24px 0 12px; }
+  .other { background: #2a2c32; color: #f4f5f7; }
+  .button:focus-visible, a:focus-visible { outline: 3px solid #f4f5f7; outline-offset: 3px; }
+  section { margin-top: 32px; padding: 20px; background: #17181c; border: 1px solid #2a2c32; border-radius: 20px; }
+  section p:last-child { margin: 14px 0 0; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <img src="/icon.png" alt="">
+
+  <div id="connect" hidden>
+    <h1>Control <span id="name">the filming phone</span></h1>
+    <p>Use this phone to steer the XbotGo camera, record and keep the score.</p>
+    <a class="button main" id="open" href="#">Open BleacherCam</a>
+    <p>Nothing happens? Install or update BleacherCam first.</p>
+  </div>
+
+  <div id="scan">
+    <h1>Control the filming phone</h1>
+    <p>On the phone that's filming, open BleacherCam and tap the code button on the camera screen. Then scan that code with this phone.</p>
+  </div>
+
+  <section id="android">
+    <h2>Get BleacherCam for Android</h2>
+    <p>Free. Both phones need it.</p>
+    <a class="button other" href="https://play.google.com/store/apps/details?id=com.jpage4500.zbotgo">Google Play</a>
+    <a class="button other" href="https://github.com/jpage4500/ZbotGoRelease/releases/download/android/BleacherCam.apk">Download the APK</a>
+    <p class="back" hidden>Then come back to this page and tap Open BleacherCam, or scan the code again.</p>
+  </section>
+
+  <section id="ios">
+    <h2>iPhone and iPad</h2>
+    <p>BleacherCam is coming soon to the App Store.</p>
+  </section>
+</main>
+<script>
+  // the same checks as LinkPairing.read
+  const fields = new URLSearchParams(location.hash.slice(1));
+  const id = fields.get('id') || '', key = fields.get('k') || '', name = (fields.get('n') || '').slice(0, 24);
+  const isAndroid = /Android/i.test(navigator.userAgent);
+  const isApple = /iPhone|iPad|iPod/i.test(navigator.userAgent) || (/Mac/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  const show = (element, on) => { element.hidden = !on; };
+  if (/^[0-9a-f]{8}$/.test(id) && /^[0-9a-f]{32}$/.test(key)) {
+    const link = 'connect?v=1&id=' + id + '&k=' + key + '&n=' + encodeURIComponent(name);
+    // Android browsers open an app by an intent link; the plain scheme is for the others
+    document.getElementById('open').href = isAndroid ? 'intent://' + link + '#Intent;scheme=bleachercam;end' : 'bleachercam://' + link;
+    if (name) document.getElementById('name').textContent = name;
+    show(document.getElementById('connect'), true);
+    show(document.getElementById('scan'), false);
+    document.querySelectorAll('.back').forEach(e => show(e, true));
+  }
+  if (isAndroid) show(document.getElementById('ios'), false);
+  if (isApple) show(document.getElementById('android'), false);
+  // the same tab, another code
+  addEventListener('hashchange', () => location.reload());
+</script>
+</body>
+</html>

@@ -160,12 +160,12 @@ same link. Shade the phone, and take it out of a thick case or off the charger i
 
 ---
 
-## Privacy
+## Privacy and terms
 
 Recordings stay on your phone unless you upload one to YouTube, and the live stream goes only where you
 send it. BleacherCam has no
 accounts and no ads. See the [privacy policy](PRIVACY.md) for what the YouTube sign-in can access and
-the little the app sends back.
+the little the app sends back, and the [terms of service](TERMS.md).
 
 ---
 

@@ -1,0 +1,39 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jpage4500.zbotgo",
+      "sha256_cert_fingerprints": [
+        "9B:8E:6B:93:F5:96:80:23:16:61:B9:96:BF:AA:5F:77:77:EF:0A:47:D8:30:B1:BD:26:BD:0A:8F:38:C2:55:84",
+        "BB:F2:A8:67:CF:D6:C9:BC:56:A7:A4:E6:34:2A:0D:10:0C:55:98:6F:3E:1F:30:83:DE:B2:C2:9D:E4:E5:CC:8B"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jpage4500.zbotgo.full",
+      "sha256_cert_fingerprints": [
+        "BB:F2:A8:67:CF:D6:C9:BC:56:A7:A4:E6:34:2A:0D:10:0C:55:98:6F:3E:1F:30:83:DE:B2:C2:9D:E4:E5:CC:8B"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jpage4500.zbotgo.beta",
+      "sha256_cert_fingerprints": [
+        "BB:F2:A8:67:CF:D6:C9:BC:56:A7:A4:E6:34:2A:0D:10:0C:55:98:6F:3E:1F:30:83:DE:B2:C2:9D:E4:E5:CC:8B"
+      ]
+    }
+  }
+]

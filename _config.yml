@@ -4,3 +4,4 @@ description: Record in full quality and live-stream at the same time, with an Xb
 theme: jekyll-theme-primer
 kramdown:
   parse_block_html: true
+include: [".well-known"]

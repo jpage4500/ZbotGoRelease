@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "U4W3KF6S6V.com.jpage4500.zbotgo"
+        ],
+        "components": [
+          {
+            "/": "/connect"
+          }
+        ]
+      }
+    ]
+  }
+}
