@@ -6,8 +6,10 @@
 
 **Record in full quality and live-stream at the same time, with an XbotGo Chameleon**
 
-[![Get it on Google Play](https://img.shields.io/badge/Get_it_on-Google_Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpage4500.zbotgo)
-[![Coming soon: iOS, Mac, Windows, Linux](https://img.shields.io/badge/Coming_soon-iOS_%C2%B7_Mac_%C2%B7_Windows_%C2%B7_Linux-555555?style=for-the-badge)](#install-other)
+[![Get it on Google Play](https://img.shields.io/badge/Google_Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpage4500.zbotgo)
+[![Download the APK](https://img.shields.io/badge/APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jpage4500/ZbotGoRelease/releases/download/android/BleacherCam.apk)
+[![Download on the App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/bleachercam/id6846867409)
+[![Coming soon: Mac, Windows, Linux](https://img.shields.io/badge/Coming_soon-Mac_%C2%B7_Windows_%C2%B7_Linux-555555?style=for-the-badge)](#install-other)
 
 <img src="resources/screenshots/camera-live.jpg" width="840" alt="Recording a basketball game and streaming it live to YouTube">
 
@@ -48,6 +50,11 @@ BleacherCam saves the full-quality recording and can also live-stream at a lower
   Tracking comes back 2 seconds after you let go
 - **Full XbotGo remote support**: the arrows steer, the record button starts and pauses (hold it to
   stop), the dot marks a highlight, and a double-press of power turns the camera back to the middle
+- **Scoreboard**: the score, the period and the clock, on the recording and the live stream. Add the
+  team names and colors, and make it see-through if you like. Turn it on in **Scoreboard** on Home
+- **Second phone**: keep the score from your seat on another phone, and steer the camera, start, pause
+  and stop the recording, mark highlights and turn tracking on or off. Scan the code on the camera
+  screen to pair. It connects over Bluetooth, without Wi-Fi, and without a code after the first time
 - **Highlights**: every highlight you marked shows on the game. Make them into one video or a clip of
   each, then play or share them
 - **Recorded games**: every game you've filmed, under Today, Yesterday and each month, with when it
@@ -70,14 +77,18 @@ BleacherCam saves the full-quality recording and can also live-stream at a lower
 
 <table>
   <tr>
+    <td colspan="2" align="center"><img src="resources/screenshots/camera-score.jpg" width="400" alt="Recording with the scoreboard on"><br><sub>The scoreboard is on the video</sub></td>
+    <td colspan="2" align="center"><img src="resources/screenshots/second-phone-camera.png" width="400" alt="Steering the camera from a second phone"><br><sub>Steer, record and track from a second phone</sub></td>
+  </tr>
+  <tr>
     <td colspan="2" align="center"><img src="resources/screenshots/camera-paused.jpg" width="400" alt="Recording paused"><br><sub>Pause and resume</sub></td>
     <td colspan="2" align="center"><img src="resources/screenshots/camera-locked.jpg" width="400" alt="Screen locked while filming"><br><sub>Lock the screen; the remote still works</sub></td>
   </tr>
   <tr>
+    <td align="center"><img src="resources/screenshots/second-phone-score.png" width="190" alt="Keeping score on a second phone"><br><sub>Keep score from your seat</sub></td>
     <td align="center"><img src="resources/screenshots/home.png" width="190" alt="Home screen"><br><sub>Home</sub></td>
     <td align="center"><img src="resources/screenshots/live-stream.png" width="190" alt="Live stream settings"><br><sub>Live stream</sub></td>
     <td align="center"><img src="resources/screenshots/sport.png" width="190" alt="Sport settings"><br><sub>Sport</sub></td>
-    <td align="center"><img src="resources/screenshots/recording.png" width="190" alt="Recording settings"><br><sub>Recording</sub></td>
   </tr>
 </table>
 
@@ -89,7 +100,7 @@ BleacherCam saves the full-quality recording and can also live-stream at a lower
 
 ## Install
 
-BleacherCam is **free**, on Google Play or as a download from GitHub.
+BleacherCam is **free**, on Google Play, the App Store, or as a download from GitHub.
 
 <a name="install-android"></a>
 <h3>Android phone / tablet</h3>
@@ -103,10 +114,13 @@ BleacherCam is **free**, on Google Play or as a download from GitHub.
 Pick one: they install as two separate apps. If you switch, your settings don't carry over and the new app
 lists only the games it records itself. The videos you already have stay on the phone, in `Movies/BleacherCam`.
 
-<a name="install-other"></a>
-<h3>iPhone / iPad, Mac, Windows and Linux</h3>
+<a name="install-ios"></a>
+<h3>iPhone / iPad</h3>
 
-The **iPhone and iPad** version is coming soon to the App Store.
+- **App Store**: [**get BleacherCam on the App Store**](https://apps.apple.com/app/bleachercam/id6846867409), which also keeps it up to date
+
+<a name="install-other"></a>
+<h3>Mac, Windows and Linux</h3>
 
 A Mac, Windows or Linux version isn't available yet, but it can be added if there's demand. If you'd use
 one, [say so](https://github.com/jpage4500/ZbotGoRelease/issues).
@@ -119,6 +133,8 @@ one, [say so](https://github.com/jpage4500/ZbotGoRelease/issues).
 3. In **Settings**, sign in to YouTube once. Or pick **Custom server** and paste an RTMP server and
    stream key (Facebook, another service, or YouTube Studio ▸ Go live ▸ Stream). Then pick the
    stream quality, the recording quality and the sport
+4. Optional: to keep score or steer from your seat, install BleacherCam on a second phone too. On the
+   camera screen, tap the code button beside the batteries and scan it with the second phone's camera
 
 ---
 
