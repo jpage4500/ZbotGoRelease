@@ -11,7 +11,7 @@
 [![Download on the App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/bleachercam/id6846867409)
 [![Coming soon: Mac, Windows, Linux](https://img.shields.io/badge/Coming_soon-Mac_%C2%B7_Windows_%C2%B7_Linux-555555?style=for-the-badge)](#install-other)
 
-<img src="resources/screenshots/camera-live.jpg" width="840" alt="Recording a basketball game and streaming it live to YouTube">
+<img src="resources/screenshots/camera-score.jpg" width="840" alt="Filming a basketball game, with the scoreboard on">
 
 </div>
 
@@ -48,13 +48,21 @@ BleacherCam saves the full-quality recording and can also live-stream at a lower
   tracking
 - **Steering**: the on-screen arrows or the XbotGo remote move the camera when it loses the play.
   Tracking comes back 2 seconds after you let go
+- **Field boundary**: the camera takes three photos of the gym, you drag six points onto the court's
+  corners and sidelines, and tracking then stays on your court instead of following the game next door
+  or the bench. Set it from the second phone
 - **Full XbotGo remote support**: the arrows steer, the record button starts and pauses (hold it to
   stop), the dot marks a highlight, and a double-press of power turns the camera back to the middle
 - **Scoreboard**: the score, the period and the clock, on the recording and the live stream. Add the
   team names and colors, and make it see-through if you like. Turn it on in **Scoreboard** on Home
-- **Second phone**: keep the score from your seat on another phone, and steer the camera, start, pause
-  and stop the recording, mark highlights and turn tracking on or off. Scan the code on the camera
-  screen to pair. It connects over Bluetooth, without Wi-Fi, and without a code after the first time
+- **Second phone**: run the whole game from your seat on another phone. Keep the score, steer the camera,
+  start, pause and stop the recording, go live and share the link, mark highlights and turn tracking on
+  or off. Scan the code on the camera screen to pair; after the first time it connects without one
+- **Live video on the second phone**: see what the camera sees, behind the controls. When both phones
+  share a Wi-Fi network or a hotspot, the video comes over that, fast enough to follow the play.
+  Otherwise it comes over Bluetooth, smaller and about one picture a second, enough to see where the
+  camera is pointing. BleacherCam picks for you and switches as your connection changes. Neither one uses
+  mobile data, and the controls always go over Bluetooth, so they work with no Wi-Fi or signal
 - **Highlights**: every highlight you marked shows on the game. Make them into one video or a clip of
   each, then play or share them
 - **Recorded games**: every game you've filmed, under Today, Yesterday and each month, with when it
@@ -77,15 +85,15 @@ BleacherCam saves the full-quality recording and can also live-stream at a lower
 
 <table>
   <tr>
-    <td colspan="2" align="center"><img src="resources/screenshots/camera-score.jpg" width="400" alt="Recording with the scoreboard on"><br><sub>The scoreboard is on the video</sub></td>
-    <td colspan="2" align="center"><img src="resources/screenshots/second-phone-camera.png" width="400" alt="Steering the camera from a second phone"><br><sub>Steer, record and track from a second phone</sub></td>
+    <td colspan="2" align="center"><img src="resources/screenshots/field-boundary.png" width="400" alt="Marking the court for the field boundary"><br><sub>Mark the court; tracking stays on it</sub></td>
+    <td colspan="2" align="center"><img src="resources/screenshots/second-phone-live.jpg" width="400" alt="The camera's live video on a second phone, with the score, the arrows and Highlight over it"><br><sub>Live video, score and steering on a second phone</sub></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="resources/screenshots/camera-paused.jpg" width="400" alt="Recording paused"><br><sub>Pause and resume</sub></td>
-    <td colspan="2" align="center"><img src="resources/screenshots/camera-locked.jpg" width="400" alt="Screen locked while filming"><br><sub>Lock the screen; the remote still works</sub></td>
+    <td colspan="2" align="center"><img src="resources/screenshots/camera-highlight-live.jpg" width="400" alt="Marking a highlight while recording and streaming live"><br><sub>Mark highlights as they happen</sub></td>
+    <td colspan="2" align="center"><img src="resources/screenshots/trim-wide.jpg" width="400" alt="The editor, with a section of the game excluded and the highlights marked"><br><sub>Trim sections and export to YouTube</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="resources/screenshots/second-phone-score.png" width="190" alt="Keeping score on a second phone"><br><sub>Keep score from your seat</sub></td>
+    <td align="center"><img src="resources/screenshots/games.png" width="190" alt="Recorded games"><br><sub>Games</sub></td>
     <td align="center"><img src="resources/screenshots/home.png" width="190" alt="Home screen"><br><sub>Home</sub></td>
     <td align="center"><img src="resources/screenshots/live-stream.png" width="190" alt="Live stream settings"><br><sub>Live stream</sub></td>
     <td align="center"><img src="resources/screenshots/sport.png" width="190" alt="Sport settings"><br><sub>Sport</sub></td>
@@ -133,8 +141,10 @@ one, [say so](https://github.com/jpage4500/ZbotGoRelease/issues).
 3. In **Settings**, sign in to YouTube once. Or pick **Custom server** and paste an RTMP server and
    stream key (Facebook, another service, or YouTube Studio ▸ Go live ▸ Stream). Then pick the
    stream quality, the recording quality and the sport
-4. Optional: to keep score or steer from your seat, install BleacherCam on a second phone too. On the
+4. Optional: to watch, keep score or steer from your seat, install BleacherCam on a second phone too. On the
    camera screen, tap the code button beside the batteries and scan it with the second phone's camera
+5. Optional: once the camera is where it'll stay for the game, tap ⋮ ▸ **Field boundary** on the
+   second phone, take the photos and mark the court, so tracking won't wander onto the next court
 
 ---
 
@@ -166,6 +176,12 @@ starts up to 2 seconds before your split.
 **How big is the upload?**
 About 5.5 GB for an hour of 1080p at Standard quality, and about 18 GB for 4K. Upload on Wi-Fi if you
 can: BleacherCam warns you when you're not on it.
+
+**Why is the video on my second phone small or slow?**
+It says **Bluetooth** beside Connected at the top: the phones couldn't reach each other over Wi-Fi. Put
+both on the same Wi-Fi, or turn on one phone's hotspot and join it with the other, and it changes to
+**Wi-Fi** on its own. Guest Wi-Fi at schools and gyms often blocks phones from reaching each other, so a
+hotspot is the surer way. The video also slows down, then stops, if the filming phone gets hot.
 
 **What happens if the phone gets too hot?**
 The phone's temperature shows next to its battery. BleacherCam warns you as it warms up. If it gets hot
