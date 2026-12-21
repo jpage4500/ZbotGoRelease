@@ -1,6 +1,6 @@
 # BleacherCam Privacy Policy
 
-_Last updated: December 13, 2026_
+_Last updated: December 21, 2026_
 
 BleacherCam is an app for filming youth sports with an XbotGo Chameleon camera. It records the game on your
 phone and can live-stream it to YouTube or another streaming server. This page explains what the app
@@ -19,6 +19,8 @@ accounts and no ads, and it never sells or shares your data.
   (see below).
 - **Settings**: the camera and remote you added, stream and recording quality, the sport, and a stream
   server and key if you entered one.
+- **Teams and players** you enter for the scoreboard, and who scored in each game. A second phone you pair
+  gets the teams too, directly over Bluetooth.
 - **Your YouTube sign-in**, if you use it (see below).
 - **A log file** of what the app did, used to fix problems. It contains no video, no stream key and no
   sign-in token.

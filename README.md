@@ -9,7 +9,7 @@
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.jpage4500.zbotgo)
 [![Download the APK](https://img.shields.io/badge/APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/jpage4500/ZbotGoRelease/releases/download/android/BleacherCam.apk)
 [![Download on the App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/app/bleachercam/id6846867409)
-[![Coming soon: Mac, Windows, Linux](https://img.shields.io/badge/Coming_soon-Mac_%C2%B7_Windows_%C2%B7_Linux-555555?style=for-the-badge)](#install-other)
+[![Download for Mac, Windows, Linux](https://img.shields.io/badge/Mac_%C2%B7_Windows_%C2%B7_Linux-555555?style=for-the-badge)](#install-other)
 
 <img src="resources/screenshots/camera-score.jpg" width="840" alt="Filming a basketball game, with the scoreboard on">
 
@@ -55,6 +55,8 @@ BleacherCam saves the full-quality recording and can also live-stream at a lower
   stop), the dot marks a highlight, and a double-press of power turns the camera back to the middle
 - **Scoreboard**: the score, the period and the clock, on the recording and the live stream. Add the
   team names and colors, and make it see-through if you like. Turn it on in **Scoreboard** on Home
+- **Who scored**: save a team with its players once, and use it for every game. Each score can go to a player, with
+  the assist. Or turn on **Quick scoring** for one-tap +1, +2 and +3 buttons
 - **Second phone**: run the whole game from your seat on another phone. Keep the score, steer the camera,
   start, pause and stop the recording, go live and share the link, mark highlights and turn tracking on
   or off. Scan the code on the camera screen to pair; after the first time it connects without one
@@ -130,8 +132,12 @@ lists only the games it records itself. The videos you already have stay on the 
 <a name="install-other"></a>
 <h3>Mac, Windows and Linux</h3>
 
-A Mac, Windows or Linux version isn't available yet, but it can be added if there's demand. If you'd use
-one, [say so](https://github.com/jpage4500/ZbotGoRelease/issues).
+On a computer, BleacherCam controls a phone that's filming, the same as a second phone does: keep the score, steer
+the camera, record and watch. It doesn't film. The computer needs Bluetooth.
+
+- [**Get the newest release**](https://github.com/jpage4500/ZbotGoRelease/releases/latest) and pick your computer's
+  installer. It updates itself after that
+- To connect, tap the code button on the filming phone, then scan the code with the computer's camera or paste its link
 
 ## Setup
 
@@ -153,7 +159,8 @@ one, [say so](https://github.com/jpage4500/ZbotGoRelease/issues).
 **Why does the screen go dark when I lock it?**
 Locking the screen while filming (top left) also turns it down to its dimmest, which saves battery
 and keeps the phone cooler over a long game. Recording, the live stream and the remote all carry on.
-Tap **Locked · tap to unlock** and the brightness comes back.
+Tap **Locked · tap to unlock** and the brightness comes back. With the filming phone up on a tripod, lock
+or unlock it from the second phone: tap the lock there and pick **Filming phone**.
 
 **What if my upload isn't fast enough for the stream size I picked?**
 GO LIVE tests your upload first (about 8 seconds; tap **Skip** if you're in a hurry) and picks the
@@ -161,6 +168,11 @@ sharpest size the connection can carry, up to the size in the Live stream settin
 another before going live. Once live, the stream lowers its bitrate when the connection struggles and
 raises it again when it recovers. The size stays the same, so on a weak connection a smaller size
 looks sharper than a larger one starved of bitrate.
+
+**Should I go live before I start recording?**
+Yes, if you're streaming. The stream's size can't change once recording starts, so GO LIVE first (turn
+on **Start recording too**) and the upload test picks the size. The recording's quality is the same
+either way.
 
 **Why is my game saved as several files?**
 So that a crash, a dead battery or the phone shutting down only loses the part being written: a video
