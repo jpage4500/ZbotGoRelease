@@ -57,16 +57,24 @@ BleacherCam saves the full-quality recording and can also live-stream at a lower
   team names and colors, and make it see-through if you like. Turn it on in **Scoreboard** on Home
 - **Who scored**: save a team with its players once, and use it for every game. Each score can go to a player, with
   the assist. Or turn on **Quick scoring** for one-tap +1, +2 and +3 buttons
+- **More stats**: turn on **Stats** in **Scoreboard** to keep rebounds, steals, missed shots, turnovers, fouls and more
+  from the second phone, for a player or the whole team. The choices fit your sport. (Not with Quick scoring, which
+  never asks who)
 - **Second phone**: run the whole game from your seat on another phone. Keep the score, steer the camera,
   start, pause and stop the recording, go live and share the link, mark highlights and turn tracking on
-  or off. Scan the code on the camera screen to pair; after the first time it connects without one
+  or off. It warns you when the filming phone is hot or low on battery. Scan the code on the camera screen to
+  pair; after the first time it connects without one
 - **Live video on the second phone**: see what the camera sees, behind the controls. When both phones
-  share a Wi-Fi network or a hotspot, the video comes over that, fast enough to follow the play.
+  share a Wi-Fi network or a hotspot, the video comes over that in 720p, fast enough to follow the play.
   Otherwise it comes over Bluetooth, smaller and about one picture a second, enough to see where the
   camera is pointing. BleacherCam picks for you and switches as your connection changes. Neither one uses
   mobile data, and the controls always go over Bluetooth, so they work with no Wi-Fi or signal
 - **Highlights**: every highlight you marked shows on the game. Make them into one video or a clip of
   each, then play or share them
+- **Game stats**: every game you kept score in: the score by quarter, each player's points, assists and other stats, every
+  score and stat one by one, and a log of everything that happened. Tap one to watch it, and save it as its own clip.
+  The stats and saved clips stay when you delete the recording to make room
+- **Share the stats**: send a game's scores or its full log as text, or a picture of the box score
 - **Recorded games**: every game you've filmed, under Today, Yesterday and each month, with when it
   started, how long it is and its size. Play, share or delete one, or several at once
 - **Merge**: stopped and started again by mistake? Select the pieces and Merge: they become one game,
@@ -162,6 +170,11 @@ and keeps the phone cooler over a long game. Recording, the live stream and the 
 Tap **Locked · tap to unlock** and the brightness comes back. With the filming phone up on a tripod, lock
 or unlock it from the second phone: tap the lock there and pick **Filming phone**.
 
+**Why does the screen go dark without locking it?**
+To keep the phone cooler. If nobody touches the filming phone for 30 seconds, its screen dims while it's
+warm and filming, or while a second phone is connected. Recording and the live stream carry on. Tap
+anywhere to brighten it: that first tap does nothing else.
+
 **What if my upload isn't fast enough for the stream size I picked?**
 GO LIVE tests your upload first (about 8 seconds; tap **Skip** if you're in a hurry) and picks the
 sharpest size the connection can carry, up to the size in the Live stream settings. You can still pick
@@ -193,7 +206,7 @@ can: BleacherCam warns you when you're not on it.
 It says **Bluetooth** beside Connected at the top: the phones couldn't reach each other over Wi-Fi. Put
 both on the same Wi-Fi, or turn on one phone's hotspot and join it with the other, and it changes to
 **Wi-Fi** on its own. Guest Wi-Fi at schools and gyms often blocks phones from reaching each other, so a
-hotspot is the surer way. The video also slows down, then stops, if the filming phone gets hot.
+hotspot is the surer way. The video also gets smaller and slower when the filming phone is warm, and stops while it's hot.
 
 **What happens if the phone gets too hot?**
 The phone's temperature shows next to its battery. BleacherCam warns you as it warms up. If it gets hot
