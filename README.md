@@ -54,10 +54,16 @@ BleacherCam saves the full-quality recording and can also live-stream at a lower
 - **Full XbotGo remote support**: the arrows steer, the record button starts and pauses (hold it to
   stop), the dot marks a highlight, and a double-press of power turns the camera back to the middle
 - **Scoreboard**: the score, the period and the clock, on the recording and the live stream. Add the
-  team names and colors, and make it see-through if you like. Turn it on in **Scoreboard** on Home
+  team names and colors, and make it see-through if you like. Turn it on in **Scoreboard / Teams** on Home
+- **Put the scoreboard where you want it**: top or bottom, left, center or right. In a corner it becomes a small
+  stacked one that covers less of the game. Move it any time, from either phone
 - **Who scored**: save a team with its players once, and use it for every game. Each score can go to a player, with
   the assist. Or turn on **Quick scoring** for one-tap +1, +2 and +3 buttons
-- **More stats**: turn on **Stats** in **Scoreboard** to keep rebounds, steals, missed shots, turnovers, fouls and more
+- **Find your team on MaxPreps**: open **Search MaxPreps** on the Teams page, find a US high school, and pick the sport and
+  level. The team is saved with its name, color and players, and one tap updates the roster later
+- **Set up teams on a computer**: open **Remote team editor** on the Teams page, and any computer on the same Wi-Fi can add
+  and change your teams in its web browser. Paste a link to a roster page, such as MaxPreps, to import its players
+- **More stats**: turn on **Stats** in **Scoreboard / Teams** to keep rebounds, steals, missed shots, turnovers, fouls and more
   from the second phone, for a player or the whole team. The choices fit your sport. (Not with Quick scoring, which
   never asks who)
 - **Second phone**: run the whole game from your seat on another phone. Keep the score, steer the camera,
@@ -101,6 +107,9 @@ BleacherCam saves the full-quality recording and can also live-stream at a lower
   <tr>
     <td colspan="2" align="center"><img src="resources/screenshots/camera-highlight-live.jpg" width="400" alt="Marking a highlight while recording and streaming live"><br><sub>Mark highlights as they happen</sub></td>
     <td colspan="2" align="center"><img src="resources/screenshots/trim-wide.jpg" width="400" alt="The editor, with a section of the game excluded and the highlights marked"><br><sub>Trim sections and export to YouTube</sub></td>
+  </tr>
+  <tr>
+    <td colspan="4" align="center"><img src="resources/screenshots/scoreboard-positions.jpg" width="820" alt="The same video six times, with the scoreboard at the top left, top center, top right, bottom left, bottom center and bottom right"><br><sub>Six places for the scoreboard on the video, stacked in the corners</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="resources/screenshots/games.png" width="190" alt="Recorded games"><br><sub>Games</sub></td>

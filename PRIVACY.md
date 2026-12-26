@@ -20,7 +20,11 @@ accounts and no ads, and it never sells or shares your data.
 - **Settings**: the camera and remote you added, stream and recording quality, the sport, and a stream
   server and key if you entered one.
 - **Teams and players** you enter for the scoreboard, and who scored in each game. A second phone you pair
-  gets the teams too, directly over Bluetooth.
+  gets the teams too, directly over Bluetooth. While the Remote team editor page is open, a computer on the same
+  network that has the code shown there can see and change them. That connection isn't encrypted, so use a network
+  you trust. If you import a roster from a link, your phone downloads that web page, and that website sees your IP
+  address. The same goes for Search MaxPreps and Update roster, which load pages and logos from maxpreps.com; it
+  also gets what you search for.
 - **Your YouTube sign-in**, if you use it (see below).
 - **A log file** of what the app did, used to fix problems. It contains no video, no stream key and no
   sign-in token.
